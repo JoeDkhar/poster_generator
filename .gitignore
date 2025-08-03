@@ -1,0 +1,190 @@
+# ===================================
+# Dynamic Conference Poster Generator
+# Project-specific .gitignore
+# ===================================
+
+# =====================================
+# SECURITY - API Keys & Sensitive Data
+# =====================================
+# Backend environment files
+backend/.env
+backend/.env.local
+backend/.env.production
+backend/.env.development
+*.env
+*.env.*
+
+# Any config files with keys
+**/config/secrets.*
+**/config/keys.*
+
+# =====================================
+# BACKEND (Flask/Python)
+# =====================================
+# Python
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+backend/.Python
+backend/build/
+backend/develop-eggs/
+backend/dist/
+backend/downloads/
+backend/eggs/
+backend/.eggs/
+backend/lib/
+backend/lib64/
+backend/parts/
+backend/sdist/
+backend/var/
+backend/wheels/
+backend/*.egg-info/
+backend/.installed.cfg
+backend/*.egg
+
+# Virtual environments
+backend/venv/
+backend/env/
+backend/ENV/
+backend/env.bak/
+backend/venv.bak/
+backend/.venv/
+
+# Flask specific
+backend/instance/
+backend/.webassets-cache
+
+# Testing
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/.tox/
+
+# =====================================
+# FRONTEND (React/Vite/Node.js)
+# =====================================
+# Dependencies
+frontend/node_modules/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
+
+# Build outputs
+frontend/dist/
+frontend/dist-ssr/
+frontend/build/
+frontend/.next/
+frontend/out/
+
+# Environment variables
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Cache directories
+frontend/.cache/
+frontend/.parcel-cache/
+frontend/.vite/
+
+# Runtime data
+frontend/pids
+frontend/*.pid
+frontend/*.seed
+frontend/*.pid.lock
+
+# Optional npm cache directory
+frontend/.npm
+
+# ESLint cache
+frontend/.eslintcache
+
+# Vite
+frontend/.vite/
+
+# =====================================
+# DEVELOPMENT TOOLS
+# =====================================
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# =====================================
+# LOGS
+# =====================================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =====================================
+# TEMPORARY FILES
+# =====================================
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# =====================================
+# PROJECT SPECIFIC
+# =====================================
+# Uploaded images (if you want to exclude user uploads)
+# frontend/src/assets/uploads/
+# backend/uploads/
+
+# Generated posters (if saved locally)
+# generated_posters/
+# poster_exports/
+
+# Test files
+test_outputs/
+*.test.png
+*.test.jpg
+
+# Documentation builds
+docs/_build/
+
+# =====================================
+# DEPLOYMENT
+# =====================================
+# Deployment configs with sensitive data
+docker-compose.override.yml
+.dockerignore
+
+# =====================================
+# PACKAGE MANAGER
+# =====================================
+# Yarn
+frontend/yarn.lock
+# If you prefer npm, comment the above and uncomment below:
+# frontend/package-lock.json
+
+# Backend package files
+backend/Pipfile.lock
+
+# =====================================
+# MISC
+# =====================================
+# Backup files
+*.bak
+*.backup
+*.orig

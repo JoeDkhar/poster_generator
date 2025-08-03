@@ -1,0 +1,289 @@
+/* Modern Poster Preview Styles */
+.poster-preview-modern {
+  position: relative;
+  overflow: hidden;
+  max-width: 800px;
+  width: 100%;
+  height: 1000px;
+  margin: 2em auto;
+  background: #f8fafc;
+  border-radius: 1em;
+  box-shadow: 0 4px 32px rgba(30,58,138,0.1);
+  padding: 3em;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1e293b;
+}
+
+/* Header Section */
+.poster-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 3em;
+  position: relative;
+  z-index: 2;
+}
+
+.department-info {
+  text-align: left;
+  line-height: 1.4;
+}
+
+.department-line {
+  font-size: 1.1em;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.2em;
+}
+
+.campus-line {
+  font-size: 1em;
+  font-weight: 500;
+  color: #6b7280;
+  margin-bottom: 0.3em;
+}
+
+.organizes-line {
+  font-size: 1em;
+  font-weight: 400;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.organization-logo-container {
+  position: relative;
+}
+
+.organization-logo {
+  width: 80px;
+  height: 60px;
+  object-fit: contain;
+  background: white;
+  border-radius: 8px;
+  padding: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+/* Event Title Section */
+.event-title-section {
+  text-align: center;
+  margin-bottom: 3em;
+  position: relative;
+  z-index: 2;
+}
+
+.event-title {
+  font-size: 3.2em;
+  font-weight: 800;
+  color: #1e3a8a;
+  line-height: 1.1;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(30,58,138,0.1);
+  letter-spacing: -0.02em;
+}
+
+/* Speaker Section (Single) */
+.speaker-section-single {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 3em;
+  align-items: center;
+  margin-bottom: 3em;
+  position: relative;
+  z-index: 2;
+}
+
+.speaker-image-container {
+  display: flex;
+  justify-content: center;
+}
+
+.speaker-image-circular {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #3b82f6;
+  box-shadow: 0 8px 32px rgba(59,130,246,0.2);
+}
+
+.speaker-placeholder-circular {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e5e7eb, #f3f4f6);
+  border: 6px solid #3b82f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  box-shadow: 0 8px 32px rgba(59,130,246,0.2);
+}
+
+.speaker-info-container {
+  text-align: left;
+}
+
+.speaker-name-modern {
+  font-size: 2.2em;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 0.3em;
+  line-height: 1.2;
+}
+
+.speaker-role-modern {
+  font-size: 1.3em;
+  color: #64748b;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+/* Event Details Section */
+.event-details-section-modern {
+  display: flex;
+  justify-content: center;
+  gap: 3em;
+  margin-bottom: 3em;
+  position: relative;
+  z-index: 2;
+}
+
+.event-detail-modern {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  font-size: 1.2em;
+  font-weight: 600;
+  color: #374151;
+  background: white;
+  padding: 1em 1.5em;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  border-left: 4px solid #3b82f6;
+}
+
+.event-detail-modern svg {
+  color: #3b82f6;
+  flex-shrink: 0;
+}
+
+/* School Information */
+.school-info-section {
+  text-align: center;
+  margin-bottom: 2em;
+  position: relative;
+  z-index: 2;
+}
+
+.school-name {
+  font-size: 1.8em;
+  font-weight: 700;
+  color: #1e3a8a;
+  background: linear-gradient(135deg, #3b82f6, #1e40af);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Footer Section */
+.poster-footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.qr-code-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.qr-code-box {
+  width: 60px;
+  height: 60px;
+  background: white;
+  border: 2px solid #3b82f6;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #3b82f6;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.qr-label {
+  font-size: 0.9em;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* SVG Overlay */
+.poster-svg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .poster-preview-modern {
+    padding: 2em;
+    height: auto;
+    min-height: 800px;
+  }
+  
+  .poster-header {
+    flex-direction: column;
+    gap: 1.5em;
+    text-align: center;
+  }
+  
+  .speaker-section-single {
+    grid-template-columns: 1fr;
+    gap: 2em;
+    text-align: center;
+  }
+  
+  .speaker-image-circular,
+  .speaker-placeholder-circular {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .event-title {
+    font-size: 2.2em;
+  }
+  
+  .speaker-name-modern {
+    font-size: 1.8em;
+  }
+  
+  .event-details-section-modern {
+    flex-direction: column;
+    gap: 1em;
+  }
+  
+  .organization-logo {
+    width: 60px;
+    height: 45px;
+  }
+}
+/* Legacy styles for backward compatibility if needed */
+body, .app-container {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f3f6fa;
+  color: #1e293b;
+  margin: 0;
+  padding: 0;
+}
