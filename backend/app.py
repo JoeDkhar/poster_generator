@@ -24,17 +24,27 @@ def generate_poster():
         if field not in data:
             return jsonify({"error": f"Missing required field: {field}"}), 400
 
-    # Build Gemini prompt for modern poster design
+    # Build comprehensive Gemini prompt for print-ready A4 poster
     prompt = (
-        f'Generate a JSON object for a modern, professional conference poster design based on the theme: "{data["theme"]}". '
-        f'This is for a conference titled "{data["title"]}" organized by the Department of {data["departmentName"]} at {data["campusName"]} Campus. '
-        f'The speaker is {data["speakerName"]} who is a {data["speakerRole"]}. '
-        'The output should be a JSON object with a "designElements" key containing: '
-        '- "colorPalette": an object with hex colors including primary (blue shade), secondary (silver/gray), accent, background, and text colors with high contrast for readability, '
-        '- "typography": an object with "titleFont" and "bodyFont" objects, each having "name" and "color" properties using modern, professional fonts like Inter, Roboto, or Montserrat, '
-        '- "background": an object with "type" and "description" for a clean, modern geometric background pattern. '
-        'Focus on blue gradients, silver accents, and professional academic styling. '
-        'Ensure all colors are accessible and suitable for printing.'
+        f'Generate a JSON object for a print-ready A4 vertical poster design based on the theme: "{data["theme"]}". '
+        f'Event: "{data["title"]}" by Department of {data["departmentName"]}, {data["campusName"]} Campus. '
+        f'Speaker: {data["speakerName"]} ({data["speakerRole"]}). '
+        f'Venue: {data["venue"]}, Time: {data["eventTime"]}, Date: {data["eventDate"]}. '
+        'Create a unique, visually distinct design with the following JSON structure: '
+        '{'
+        '"designElements": {'
+        '"layout": {"type": "variant1|variant2|variant3", "description": "layout arrangement details"}, '
+        '"colorPalette": {"primary": "#hex", "secondary": "#hex", "accent": "#hex", "background": "#hex", "text": "#hex"}, '
+        '"typography": {"titleFont": {"name": "font-name", "size": "large", "weight": "bold", "color": "#hex"}, "bodyFont": {"name": "font-name", "size": "medium", "weight": "normal", "color": "#hex"}}, '
+        '"background": {"type": "gradient|illustration|texture", "description": "theme-specific background", "elements": ["element1", "element2"]}, '
+        '"themeElements": {"style": "modern|academic|creative", "mood": "professional|energetic|calm", "visualMotifs": ["motif1", "motif2"]} '
+        '} '
+        '} '
+        f'Make the design reflect the "{data["theme"]}" theme with unique visual elements. '
+        'Ensure colors are print-ready with high contrast, fonts are professional and readable. '
+        'Background should be theme-appropriate (tech: circuits/digital, academic: scholarly elements, etc.). '
+        'Layout should be one of three variants to ensure visual uniqueness. '
+        'All colors must be suitable for A4 printing at 300dpi.'
     )
 
     try:
